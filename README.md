@@ -2,7 +2,7 @@ Hi, I'm Shashank 👋
 
 Final-year Civil Engineering student at IIT Bombay with a strong focus on AI, GenAI, and backend systems.
 
-I build real-world AI systems — not just models, but full pipelines — from data processing to deployment.
+I build real-world AI systems not just models, but full pipelines from data processing to deployment.
 
 🔹 Worked on LLMs, RAG pipelines, and multi-agent systems  
 🔹 Built and deployed production-ready apps using FastAPI, Docker, and Streamlit  
