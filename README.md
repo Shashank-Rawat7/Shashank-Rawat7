@@ -1,57 +1,54 @@
 Hi, I'm Shashank 👋
 
-Final-year Civil Engineering student at IIT Bombay with a strong focus on AI, GenAI, and backend systems.
+IIT Bombay Civil Engineering graduate focused on building practical AI/GenAI applications, retrieval systems, and agentic workflows.
 
-I build real-world AI systems not just models, but full pipelines from data processing to deployment.
+I enjoy engineering end-to-end systems — from data ingestion and retrieval to API design, evaluation, and deployment.
 
-🔹 Worked on LLMs, RAG pipelines, and multi-agent systems  
-🔹 Built and deployed production-ready apps using FastAPI, Docker, and Streamlit  
-🔹 Experienced with LangChain, LangGraph, Transformers, and vector databases  
-🔹 Strong foundation in ML, Deep Learning, and DSA  
+🔹 Building RAG applications with document processing, hybrid retrieval, and grounded responses  
+🔹 Developing multi-agent workflows using LangGraph for research and code-generation tasks  
+🔹 Designing backend services with FastAPI, PostgreSQL, authentication, and Docker  
+🔹 Evaluating LLM applications with automated tests, retrieval metrics, and observability  
 
 ---
 
-🚀 What I’ve Built:
+🚀 What I've Built:
 
-• AI Resume Parser (LLM-based)  
-  → Gemini + LangChain pipeline for resume analysis, ATS optimization, and skill gap detection  
+• [DocuMindRAG](https://github.com/Shashank-Rawat7/DocumindRAG)  
+  → End-to-end document intelligence and RAG application with file ingestion, processing, retrieval, and grounded chat; built around FastAPI, PostgreSQL, and Docker  
 
-• Multi-Agent AI Coding IDE  
-  → Built using LangGraph with multiple agents for code generation, refactoring, and execution  
+• [ResumeReviewer](https://github.com/Shashank-Rawat7/ResumeReviewer)  
+  → LLM-powered resume analysis system with skill-gap detection, evidence-backed feedback, ATS-oriented bullet rewrites, and course recommendations  
 
-• Brain Tumor Classification (ViT)  
-  → Achieved 93% accuracy using Vision Transformers on MRI data  
+• [AgentCode-ReBuild](https://github.com/Shashank-Rawat7/AgentCode-ReBuild)  
+  → Browser-based AI coding environment with LangGraph planner/developer agents, controlled workspace file operations, and code execution through a self-hosted Piston sandbox  
 
-• UPSC Data Extraction Pipeline  
-  → Automated PDF → structured JSON pipeline for ML-ready datasets  
+• ScholarAgent — Multi-Agent Research Assistant  
+  → LangGraph-based Planner, Search, Reader, and Critic agents for citation-grounded research reviews across 500+ papers; hybrid retrieval with BM25, dense search, RRF, and cross-encoder reranking (Recall@10: 0.85)  
 
 ---
 
 💼 Experience:
 
-• AI Engineer Intern @ Stemlearning  
-  → Fine-tuned LLaMA3 (LoRA), improved latency by 42%, built safe chatbot systems  
-
 • Business Analyst Intern @ Aditya Birla Health Insurance  
-  → Designed Corporate Health Index impacting 200+ corporates  
+  → Researched health metrics and contributed to the logic design of a corporate health metric tool  
 
 ---
 
 🛠 Tech Stack:
 
 Languages: Python, C++, SQL  
-AI/ML: Transformers, RAG, LangChain, LangGraph  
-Backend: FastAPI, Docker  
-Data: Pandas, NumPy, FAISS, Chroma  
-Other: Power BI, Excel  
+AI/LLM: RAG, LangChain, LangGraph, LLM evaluation, hybrid retrieval, reranking  
+Backend: FastAPI, REST APIs, Pydantic, SQLAlchemy  
+Databases: PostgreSQL, pgvector  
+Tools & Infrastructure: Docker, Git, pytest, Streamlit, React  
 
 ---
 
 📌 Currently:
 
-• Learning Deep Learning & GenAI systems in depth  
-• Exploring advanced RAG + agent workflows  
-• Preparing for SDE / AI roles  
+• Deepening my understanding of production-oriented RAG and agentic AI systems  
+• Exploring LLM evaluation, retrieval quality, and reliable backend architecture  
+• Open to opportunities in AI Engineering, GenAI Engineering, and Backend Development  
 
 ---
 
