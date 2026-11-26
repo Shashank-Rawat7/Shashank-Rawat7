@@ -23,7 +23,7 @@ I enjoy engineering end-to-end systems — from data ingestion and retrieval to 
   → Browser-based AI coding environment with LangGraph planner/developer agents, controlled workspace file operations, and code execution through a self-hosted Piston sandbox  
 
 • ScholarAgent — Multi-Agent Research Assistant  
-  → LangGraph-based Planner, Search, Reader, and Critic agents for citation-grounded research reviews across 500+ papers; hybrid retrieval with BM25, dense search, RRF, and cross-encoder reranking (Recall@10: 0.85)  
+  → LangGraph-based Planner, Search, Reader, and Critic agents for citation-grounded reviews across 500+ papers; BM25 + dense retrieval, RRF, and cross-encoder reranking (Recall@10: 0.85), with 90%+ RAGAS faithfulness and Semantic Scholar citation-graph expansion  
 
 ---
 
